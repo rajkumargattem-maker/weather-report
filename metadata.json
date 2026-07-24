@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Hyper-local weather analytics, 7-day forecast, hourly breakdowns, interactive charts, air quality metrics, and AI planning recommendations powered by Open-Meteo and Gemini.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
